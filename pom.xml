@@ -117,7 +117,7 @@
         <hamcrest.version>3.0</hamcrest.version>
         <java-faker.version>1.0.2</java-faker.version>
         <data-faker.version>2.7.0</data-faker.version>
-        <instancio.version>6.2.1</instancio.version>
+        <instancio.version>6.2.2</instancio.version>
         <mockito.version>5.24.0</mockito.version>
         <htmlunit.version>5.8.0</htmlunit.version>
         <testng.version>7.12.0</testng.version>
@@ -216,7 +216,7 @@
         <aalto-xml.version>1.4.0</aalto-xml.version>
         <glassfish-jaxb.version>4.0.9</glassfish-jaxb.version>
         <woodstox5.version>7.3.0</woodstox5.version>
-        <openpdf.version>3.0.5</openpdf.version>
+        <openpdf.version>3.0.6</openpdf.version>
         <jaxen.version>2.0.6</jaxen.version>
         <xom.version>1.4.6</xom.version>
         <jte.version>3.2.5</jte.version>
@@ -271,7 +271,7 @@
         <jaybird.version>6.0.7</jaybird.version>
         <jdbi.version>3.55.0</jdbi.version>
         <couchbase-client.version>3.13.1</couchbase-client.version>
-        <openjpa.version>4.1.1</openjpa.version>
+        <openjpa.version>4.2.0</openjpa.version>
         <mysql.version>26.10.0</mysql.version>
         <sqlserver.version>13.6.1.jre11</sqlserver.version>
         <oracle.version>23.26.4.0.0</oracle.version>
@@ -333,7 +333,7 @@
         <!--cloud services-->
         <appengine-sdk.version>2.0.10</appengine-sdk.version>
         <aws-java-sdk.version>1.12.797</aws-java-sdk.version>
-        <aws-java-sdk2.version>2.59.5</aws-java-sdk2.version>
+        <aws-java-sdk2.version>2.59.7</aws-java-sdk2.version>
         <google-gax.version>2.91.0</google-gax.version>
         <google-http-client.version>2.2.0</google-http-client.version>
         <google-cloud-bom.version>26.94.0</google-cloud-bom.version>
