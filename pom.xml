@@ -83,7 +83,7 @@
         <resilience4j.version>2.4.0</resilience4j.version>
         <failsafe.version>3.3.2</failsafe.version>
         <eclipse-collections.version>13.0.0</eclipse-collections.version>
-        <agrona.version>2.7.1</agrona.version>
+        <agrona.version>2.7.2</agrona.version>
         <math-parser.version>6.1.2</math-parser.version>
         <rgxgen.version>3.1</rgxgen.version>
         <nuprocess.version>4.0.0</nuprocess.version>
@@ -121,7 +121,7 @@
         <mockito.version>5.24.0</mockito.version>
         <htmlunit.version>5.8.0</htmlunit.version>
         <testng.version>7.12.0</testng.version>
-        <selenium.version>4.53.0</selenium.version>
+        <selenium.version>4.54.0</selenium.version>
         <selenium-htmlunit-driver.version>4.13.0</selenium-htmlunit-driver.version>
         <jsonassert.version>2.0-rc1</jsonassert.version>
         <json-smart.version>2.6.1</json-smart.version>
@@ -267,7 +267,7 @@
         <hikaricp.version>7.1.0</hikaricp.version>
         <jasperreports.version>6.5.1</jasperreports.version>
         <unboundid-ldapsdk.version>7.0.6</unboundid-ldapsdk.version>
-        <postgresql.version>42.7.14</postgresql.version>
+        <postgresql.version>42.7.15</postgresql.version>
         <jaybird.version>6.0.7</jaybird.version>
         <jdbi.version>3.55.0</jdbi.version>
         <couchbase-client.version>3.13.1</couchbase-client.version>
@@ -333,7 +333,7 @@
         <!--cloud services-->
         <appengine-sdk.version>2.0.10</appengine-sdk.version>
         <aws-java-sdk.version>1.12.797</aws-java-sdk.version>
-        <aws-java-sdk2.version>2.59.7</aws-java-sdk2.version>
+        <aws-java-sdk2.version>2.59.8</aws-java-sdk2.version>
         <google-gax.version>2.91.0</google-gax.version>
         <google-http-client.version>2.2.0</google-http-client.version>
         <google-cloud-bom.version>26.94.0</google-cloud-bom.version>
