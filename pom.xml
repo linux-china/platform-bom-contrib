@@ -216,7 +216,7 @@
         <aalto-xml.version>1.4.0</aalto-xml.version>
         <glassfish-jaxb.version>4.0.9</glassfish-jaxb.version>
         <woodstox5.version>7.3.0</woodstox5.version>
-        <openpdf.version>3.0.6</openpdf.version>
+        <openpdf.version>3.0.7</openpdf.version>
         <jaxen.version>2.0.6</jaxen.version>
         <xom.version>1.4.6</xom.version>
         <jte.version>3.2.5</jte.version>
@@ -255,10 +255,10 @@
         <h2.version>2.5.252</h2.version>
         <hsqldb.version>2.7.4</hsqldb.version>
         <sqlite-jdbc.version>3.54.1.0</sqlite-jdbc.version>
-        <neo4j-java-driver.version>6.3.0</neo4j-java-driver.version>
+        <neo4j-java-driver.version>6.4.0</neo4j-java-driver.version>
         <etcd4j.version>2.18.0</etcd4j.version>
         <consul-api.version>1.4.5</consul-api.version>
-        <elasticsearch.version>9.5.6</elasticsearch.version>
+        <elasticsearch.version>9.5.7</elasticsearch.version>
         <hazelcast.version>5.7.0</hazelcast.version>
         <hazelcast-hibernate4.version>2.1.1</hazelcast-hibernate4.version>
         <hazelcast-hibernate5.version>4.2</hazelcast-hibernate5.version>
@@ -319,7 +319,7 @@
         <solr.version>10.0.0</solr.version>
         <bsh.version>2.0b5</bsh.version>
         <tomcat.version>11.0.29</tomcat.version>
-        <groovy.version>6.0.0</groovy.version>
+        <groovy.version>6.0.1</groovy.version>
         <zookeeper.version>3.10.0</zookeeper.version>
         <curator.version>5.9.0</curator.version>
         <zkclient.version>0.11</zkclient.version>
@@ -333,7 +333,7 @@
         <!--cloud services-->
         <appengine-sdk.version>2.0.10</appengine-sdk.version>
         <aws-java-sdk.version>1.12.797</aws-java-sdk.version>
-        <aws-java-sdk2.version>2.59.11</aws-java-sdk2.version>
+        <aws-java-sdk2.version>2.59.13</aws-java-sdk2.version>
         <google-gax.version>2.91.0</google-gax.version>
         <google-http-client.version>2.2.0</google-http-client.version>
         <google-cloud-bom.version>26.94.0</google-cloud-bom.version>
