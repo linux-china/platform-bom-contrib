@@ -164,7 +164,7 @@
         <javax-cache.version>1.1.1</javax-cache.version>
         <cfg4j.version>4.4.1</cfg4j.version>
         <jsch.version>0.1.55</jsch.version>
-        <jsch2.version>2.28.8</jsch2.version>
+        <jsch2.version>2.28.9</jsch2.version>
         <zipkin.version>3.6.1</zipkin.version>
         <zipkin-brave.version>6.3.1</zipkin-brave.version>
         <zipkin-reporter2.version>3.5.3</zipkin-reporter2.version>
@@ -202,7 +202,7 @@
         <thymeleaf-extras-conditionalcomments.version>2.1.2.RELEASE</thymeleaf-extras-conditionalcomments.version>
         <unbescape.version>1.1.8.RELEASE</unbescape.version>
         <attoparser.version>2.0.10.RELEASE</attoparser.version>
-        <jmustache.version>1.16</jmustache.version>
+        <jmustache.version>1.17</jmustache.version>
         <wss4j2.version>4.0.3</wss4j2.version>
         <objenesis.version>3.6</objenesis.version>
         <jopt-simple.version>5.0.4</jopt-simple.version>
@@ -216,8 +216,8 @@
         <aalto-xml.version>1.4.0</aalto-xml.version>
         <glassfish-jaxb.version>4.0.9</glassfish-jaxb.version>
         <woodstox5.version>7.3.0</woodstox5.version>
-        <openpdf.version>3.0.7</openpdf.version>
-        <jaxen.version>2.0.6</jaxen.version>
+        <openpdf.version>4.0.0</openpdf.version>
+        <jaxen.version>2.1.0</jaxen.version>
         <xom.version>1.4.6</xom.version>
         <jte.version>3.2.5</jte.version>
         <evo-inflector.version>2.0</evo-inflector.version>
@@ -228,13 +228,13 @@
         <jandex.version>3.6.1</jandex.version>
         <!--persistence-->
         <hibernate.version>7.4.14.Final</hibernate.version>
-        <hibernate-validator.version>9.1.4.Final</hibernate-validator.version>
+        <hibernate-validator.version>9.2.0.Final</hibernate-validator.version>
         <hibernate-types.version>2.21.1</hibernate-types.version>
         <jooq.version>3.21.10</jooq.version>
         <jedis.version>8.1.0</jedis.version>
         <lettuce.version>7.8.0.RELEASE</lettuce.version>
         <caffeine.version>3.3.1</caffeine.version>
-        <jettison.version>1.5.7</jettison.version>
+        <jettison.version>1.5.8</jettison.version>
         <mybatis.version>3.6.0</mybatis.version>
         <mybatis-spring.version>4.1.0</mybatis-spring.version>
         <javax-jdo.version>3.1</javax-jdo.version>
@@ -284,7 +284,7 @@
         <bouncycastle.version>1.87</bouncycastle.version>
         <token-bucket.version>1.7</token-bucket.version>
         <nimbus-jose-jwt.version>10.11</nimbus-jose-jwt.version>
-        <oauth2-oidc-sdk.version>11.39</oauth2-oidc-sdk.version>
+        <oauth2-oidc-sdk.version>11.39.1</oauth2-oidc-sdk.version>
         <jjwt.version>0.13.0</jjwt.version>
         <totp.version>1.7.1</totp.version>
         <shiro.version>3.0.2</shiro.version>
@@ -333,7 +333,7 @@
         <!--cloud services-->
         <appengine-sdk.version>2.0.10</appengine-sdk.version>
         <aws-java-sdk.version>1.12.797</aws-java-sdk.version>
-        <aws-java-sdk2.version>2.59.13</aws-java-sdk2.version>
+        <aws-java-sdk2.version>2.59.16</aws-java-sdk2.version>
         <google-gax.version>2.91.0</google-gax.version>
         <google-http-client.version>2.2.0</google-http-client.version>
         <google-cloud-bom.version>26.94.0</google-cloud-bom.version>
@@ -344,7 +344,7 @@
         <sundr.version>0.400.1</sundr.version>
         <cloudevents-java.version>5.1.0</cloudevents-java.version>
         <!--languages-->
-        <kotlin.version>2.4.21</kotlin.version>
+        <kotlin.version>2.5.0</kotlin.version>
         <kotlinx-coroutines.version>1.11.0</kotlinx-coroutines.version>
         <kotlinx-serialization.version>1.13.0</kotlinx-serialization.version>
         <jruby.version>10.1.2.0</jruby.version>
