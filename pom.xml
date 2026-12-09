@@ -149,7 +149,7 @@
         <okio.version>3.18.2</okio.version>
         <openhft-chronicle.version>3.6.4</openhft-chronicle.version>
         <openhft-lang.version>6.8.2</openhft-lang.version>
-        <netty.version>4.2.21.Final</netty.version>
+        <netty.version>4.2.22.Final</netty.version>
         <netty3.version>3.10.6.Final</netty3.version>
         <grpc.version>1.86.0</grpc.version>
         <asynchttpclient.version>3.0.15</asynchttpclient.version>
@@ -240,8 +240,8 @@
         <javax-jdo.version>3.1</javax-jdo.version>
         <mariadb.version>4.0.0</mariadb.version>
         <mariadb-r2dbc.version>1.4.2</mariadb-r2dbc.version>
-        <mongodb.version>5.16.0</mongodb.version>
-        <mongodb-reactivestreams.version>5.16.0</mongodb-reactivestreams.version>
+        <mongodb.version>5.17.0</mongodb.version>
+        <mongodb-reactivestreams.version>5.17.0</mongodb-reactivestreams.version>
         <embedded-mongo.version>3.2.0</embedded-mongo.version>
         <fongo.version>2.1.1</fongo.version>
         <cassandra-driver.version>4.19.4</cassandra-driver.version>
@@ -270,7 +270,7 @@
         <postgresql.version>42.7.15</postgresql.version>
         <jaybird.version>6.0.7</jaybird.version>
         <jdbi.version>3.55.0</jdbi.version>
-        <couchbase-client.version>3.13.1</couchbase-client.version>
+        <couchbase-client.version>3.13.2</couchbase-client.version>
         <openjpa.version>4.2.0</openjpa.version>
         <mysql.version>26.10.0</mysql.version>
         <sqlserver.version>13.6.1.jre11</sqlserver.version>
@@ -318,7 +318,7 @@
         <jboss-logging.version>3.6.3.Final</jboss-logging.version>
         <solr.version>10.0.0</solr.version>
         <bsh.version>2.0b5</bsh.version>
-        <tomcat.version>11.0.29</tomcat.version>
+        <tomcat.version>11.0.30</tomcat.version>
         <groovy.version>6.0.1</groovy.version>
         <zookeeper.version>3.10.0</zookeeper.version>
         <curator.version>5.9.0</curator.version>
@@ -333,8 +333,8 @@
         <!--cloud services-->
         <appengine-sdk.version>2.0.10</appengine-sdk.version>
         <aws-java-sdk.version>1.12.797</aws-java-sdk.version>
-        <aws-java-sdk2.version>2.60.0</aws-java-sdk2.version>
-        <google-gax.version>2.91.0</google-gax.version>
+        <aws-java-sdk2.version>2.60.2</aws-java-sdk2.version>
+        <google-gax.version>2.92.0</google-gax.version>
         <google-http-client.version>2.2.0</google-http-client.version>
         <google-cloud-bom.version>26.95.0</google-cloud-bom.version>
         <sendgrid.version>5.0.0-rc.1</sendgrid.version>
@@ -363,7 +363,7 @@
         <javax-money.version>1.1</javax-money.version>
         <moneta.version>1.4.5</moneta.version>  <!-- javax money -->
         <angus-mail.version>2.1.0-M1</angus-mail.version>
-        <simplejavamail.version>9.3.10</simplejavamail.version>
+        <simplejavamail.version>9.3.11</simplejavamail.version>
         <!--springsource-->
         <spring.version>7.1.0</spring.version>
         <spring-framework.version>7.1.0</spring-framework.version>
@@ -397,7 +397,7 @@
         <spring-amqp.version>4.1.2</spring-amqp.version>
         <rabbit-amqp-client.version>5.38.0</rabbit-amqp-client.version>
         <rabbit-http-client.version>5.7.0</rabbit-http-client.version>
-        <rabbit-stream-client.version>1.13.1</rabbit-stream-client.version>
+        <rabbit-stream-client.version>1.13.2</rabbit-stream-client.version>
         <spring-vault.version>4.2.0</spring-vault.version>
         <spring-kafka.version>4.2.0</spring-kafka.version>
         <spring-pulsar.version>2.0.8</spring-pulsar.version>
