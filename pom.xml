@@ -46,7 +46,7 @@
         <graphviz-java.version>0.18.1</graphviz-java.version>
         <twelvemonkeys-imageio.version>3.15.3</twelvemonkeys-imageio.version>
         <emoji-java.version>5.1.1</emoji-java.version>
-        <vertx.version>5.2.3</vertx.version>
+        <vertx.version>5.2.4</vertx.version>
         <!--system management & monitor-->
         <dropwizard-metrics.version>4.2.40</dropwizard-metrics.version>
         <opentelemetry.version>1.68.0</opentelemetry.version>
@@ -249,20 +249,20 @@
         <ehcache.version>2.10.9.2</ehcache.version>
         <mapdb.version>3.1.0</mapdb.version>
         <flyway.version>13.13.0</flyway.version>
-        <liquibase.version>5.0.4</liquibase.version>
+        <liquibase.version>5.0.5</liquibase.version>
         <derby.version>10.17.1.0</derby.version>
         <flexy-pool.version>3.1.1</flexy-pool.version>
         <h2.version>2.5.252</h2.version>
         <hsqldb.version>2.7.4</hsqldb.version>
-        <sqlite-jdbc.version>3.54.1.0</sqlite-jdbc.version>
+        <sqlite-jdbc.version>3.55.0.0</sqlite-jdbc.version>
         <neo4j-java-driver.version>6.4.0</neo4j-java-driver.version>
         <etcd4j.version>2.18.0</etcd4j.version>
         <consul-api.version>1.4.5</consul-api.version>
-        <elasticsearch.version>9.5.7</elasticsearch.version>
+        <elasticsearch.version>9.6.0</elasticsearch.version>
         <hazelcast.version>5.7.0</hazelcast.version>
         <hazelcast-hibernate4.version>2.1.1</hazelcast-hibernate4.version>
         <hazelcast-hibernate5.version>4.2</hazelcast-hibernate5.version>
-        <infinispan.version>16.3.2</infinispan.version>
+        <infinispan.version>16.3.3</infinispan.version>
         <querydsl.version>5.1.0</querydsl.version>
         <hikaricp.version>7.1.0</hikaricp.version>
         <jasperreports.version>6.5.1</jasperreports.version>
