@@ -55,7 +55,7 @@
         <slf4j.version>2.1.0-alpha1</slf4j.version>
         <flogger.version>0.9</flogger.version>
         <jna.version>5.19.1</jna.version>
-        <oshi.version>7.8.2</oshi.version>
+        <oshi.version>7.9.0</oshi.version>
         <prometheus-client.version>1.10.0</prometheus-client.version>
         <!--productivity & tools-->
         <functionaljava.version>5.0</functionaljava.version>
@@ -177,20 +177,20 @@
         <!--parsers & templates & serializer-->
         <jsqlparser.version>5.4</jsqlparser.version>
         <javaparser.version>3.28.2</javaparser.version>
-        <jackson2.version>2.23.0</jackson2.version>
-        <jackson-bom.version>3.3.0</jackson-bom.version>
+        <jackson2.version>2.23.1</jackson2.version>
+        <jackson-bom.version>3.3.1</jackson-bom.version>
         <moshi.version>1.15.2</moshi.version>
         <classmate.version>1.8.0</classmate.version>
         <snakeyaml.version>2.7</snakeyaml.version>
         <json-patch.version>1.9</json-patch.version>
         <gson.version>2.15.0</gson.version>
         <fastjson2.version>2.0.66</fastjson2.version>
-        <protobuf.version>4.36.2</protobuf.version>
+        <protobuf.version>4.37.0</protobuf.version>
         <json-smart.versfion>2.5.2</json-smart.versfion>
         <json-path.version>3.0.0</json-path.version>
         <json-masker.version>1.1.4</json-masker.version>
         <itext.version>4.2.2</itext.version>
-        <json.version>20260814</json.version>
+        <json.version>20261213</json.version>
         <kryo.version>4.0.3</kryo.version>
         <jsoup.version>1.24.1</jsoup.version>
         <thymeleaf.version>3.1.7.RELEASE</thymeleaf.version>
@@ -206,7 +206,7 @@
         <wss4j2.version>4.0.3</wss4j2.version>
         <objenesis.version>3.6</objenesis.version>
         <jopt-simple.version>5.0.4</jopt-simple.version>
-        <rometools.version>2.1.0</rometools.version>
+        <rometools.version>2.1.2</rometools.version>
         <xmlprojector.version>1.4.26</xmlprojector.version>
         <freemarker.version>2.3.35</freemarker.version>
         <dom4j-java8.version>2.2.0</dom4j-java8.version>
@@ -216,7 +216,7 @@
         <aalto-xml.version>1.4.0</aalto-xml.version>
         <glassfish-jaxb.version>4.0.10</glassfish-jaxb.version>
         <woodstox5.version>7.3.0</woodstox5.version>
-        <openpdf.version>4.0.0</openpdf.version>
+        <openpdf.version>4.0.1</openpdf.version>
         <jaxen.version>2.1.0</jaxen.version>
         <xom.version>1.4.6</xom.version>
         <jte.version>3.2.5</jte.version>
@@ -311,7 +311,7 @@
         <commons-dbcp2.version>2.14.0</commons-dbcp2.version>
         <commons-rng.version>1.7</commons-rng.version>
         <commons-logging.version>1.4.0</commons-logging.version>
-        <poi.version>6.0.0</poi.version>
+        <poi.version>6.0.1</poi.version>
         <kafka.version>4.4.0</kafka.version>
         <pulsar.version>5.0.1</pulsar.version>
         <log4j2.version>2.26.1</log4j2.version>
@@ -334,9 +334,9 @@
         <appengine-sdk.version>2.0.10</appengine-sdk.version>
         <aws-java-sdk.version>1.12.797</aws-java-sdk.version>
         <aws-java-sdk2.version>2.60.4</aws-java-sdk2.version>
-        <google-gax.version>2.92.0</google-gax.version>
-        <google-http-client.version>2.2.0</google-http-client.version>
-        <google-cloud-bom.version>26.95.0</google-cloud-bom.version>
+        <google-gax.version>2.93.0</google-gax.version>
+        <google-http-client.version>2.2.1</google-http-client.version>
+        <google-cloud-bom.version>26.96.0</google-cloud-bom.version>
         <sendgrid.version>5.0.0-rc.1</sendgrid.version>
         <kubernetes-client.version>28.0.0</kubernetes-client.version>
         <fabric8-kubernetes-client.version>8.0.0</fabric8-kubernetes-client.version>
