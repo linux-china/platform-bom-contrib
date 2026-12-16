@@ -227,7 +227,7 @@
         <dflib.version>2.0.0-M7</dflib.version>
         <jandex.version>3.6.1</jandex.version>
         <!--persistence-->
-        <hibernate.version>7.4.14.Final</hibernate.version>
+        <hibernate.version>7.4.18.Final</hibernate.version>
         <hibernate-validator.version>9.2.0.Final</hibernate-validator.version>
         <hibernate-types.version>2.21.1</hibernate-types.version>
         <jooq.version>3.21.10</jooq.version>
@@ -278,6 +278,7 @@
         <influxdb-java.version>2.25</influxdb-java.version>
         <r2dbc-bom.version>Borca-SR2</r2dbc-bom.version>
         <datastax.version>4.17.0</datastax.version>
+        <vibur.version>27.0</vibur.version>
         <!--security-->
         <cas-client.version>3.6.4</cas-client.version>
         <jasypt.version>1.9.3</jasypt.version>
@@ -333,7 +334,7 @@
         <!--cloud services-->
         <appengine-sdk.version>2.0.10</appengine-sdk.version>
         <aws-java-sdk.version>1.12.797</aws-java-sdk.version>
-        <aws-java-sdk2.version>2.60.4</aws-java-sdk2.version>
+        <aws-java-sdk2.version>2.61.1</aws-java-sdk2.version>
         <google-gax.version>2.93.0</google-gax.version>
         <google-http-client.version>2.2.1</google-http-client.version>
         <google-cloud-bom.version>26.96.0</google-cloud-bom.version>
@@ -792,6 +793,11 @@
                 <version>${datastax.version}</version>
                 <scope>import</scope>
                 <type>pom</type>
+            </dependency>
+            <dependency>
+                <groupId>org.vibur</groupId>
+                <artifactId>vibur-dbcp</artifactId>
+                <version>${vibur.version}</version>
             </dependency>
             <dependency>
                 <groupId>org.tmatesoft.svnkit</groupId>
