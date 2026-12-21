@@ -133,7 +133,7 @@
         <powermock.version>2.0.9</powermock.version>
         <testcontainers.version>2.0.5</testcontainers.version>
         <dbunit.version>3.5.4</dbunit.version>
-        <rest-assured.version>7.0.0</rest-assured.version>
+        <rest-assured.version>7.0.1</rest-assured.version>
         <assertj.version>4.0.0-M1</assertj.version>
         <assertj-json.version>4.1.1</assertj-json.version>
         <jfairy.version>0.10.0</jfairy.version>
@@ -211,7 +211,7 @@
         <freemarker.version>2.3.35</freemarker.version>
         <dom4j-java8.version>2.2.0</dom4j-java8.version>
         <hessian.version>4.0.66</hessian.version>
-        <xmlunit.version>2.14.0</xmlunit.version>
+        <xmlunit.version>2.14.1</xmlunit.version>
         <xstream.version>1.4.21</xstream.version>
         <aalto-xml.version>1.4.0</aalto-xml.version>
         <glassfish-jaxb.version>4.0.10</glassfish-jaxb.version>
@@ -252,7 +252,7 @@
         <liquibase.version>5.0.5</liquibase.version>
         <derby.version>10.17.1.0</derby.version>
         <flexy-pool.version>3.1.1</flexy-pool.version>
-        <h2.version>2.5.252</h2.version>
+        <h2.version>2.6.260</h2.version>
         <hsqldb.version>2.7.4</hsqldb.version>
         <sqlite-jdbc.version>3.55.0.0</sqlite-jdbc.version>
         <neo4j-java-driver.version>6.4.0</neo4j-java-driver.version>
@@ -364,7 +364,7 @@
         <javax-money.version>1.1</javax-money.version>
         <moneta.version>1.4.5</moneta.version>  <!-- javax money -->
         <angus-mail.version>2.1.0-M1</angus-mail.version>
-        <simplejavamail.version>9.3.12</simplejavamail.version>
+        <simplejavamail.version>9.3.13</simplejavamail.version>
         <!--springsource-->
         <spring.version>7.1.1</spring.version>
         <spring-framework.version>7.1.1</spring-framework.version>
