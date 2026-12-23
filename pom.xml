@@ -120,7 +120,7 @@
         <instancio.version>6.2.2</instancio.version>
         <mockito.version>5.25.0</mockito.version>
         <htmlunit.version>5.10.0</htmlunit.version>
-        <testng.version>7.12.0</testng.version>
+        <testng.version>7.13.0</testng.version>
         <selenium.version>4.55.0</selenium.version>
         <selenium-htmlunit-driver.version>4.13.0</selenium-htmlunit-driver.version>
         <jsonassert.version>2.0-rc1</jsonassert.version>
@@ -173,7 +173,7 @@
         <jetty.version>12.1.16</jetty.version>
         <jetty-el.version>8.5.35</jetty-el.version>
         <undertow.version>2.3.20.Final</undertow.version>
-        <jersey.version>5.0.0-M1</jersey.version>
+        <jersey.version>5.0.0-M2</jersey.version>
         <!--parsers & templates & serializer-->
         <jsqlparser.version>5.4</jsqlparser.version>
         <javaparser.version>3.29.0</javaparser.version>
@@ -314,7 +314,7 @@
         <commons-logging.version>1.4.0</commons-logging.version>
         <poi.version>6.0.1</poi.version>
         <kafka.version>4.4.0</kafka.version>
-        <pulsar.version>5.0.1</pulsar.version>
+        <pulsar.version>5.0.2</pulsar.version>
         <log4j2.version>2.26.1</log4j2.version>
         <jboss-logging.version>3.6.3.Final</jboss-logging.version>
         <solr.version>10.0.0</solr.version>
@@ -325,7 +325,7 @@
         <curator.version>5.9.0</curator.version>
         <zkclient.version>0.11</zkclient.version>
         <activemq.version>6.4.0</activemq.version>
-        <artemis.version>2.57.0</artemis.version>
+        <artemis.version>2.58.0</artemis.version>
         <apacheds.version>1.5.7</apacheds.version>
         <httpasyncclient.version>4.1.5</httpasyncclient.version>
         <svnkit.version>1.10.11</svnkit.version>
@@ -334,7 +334,7 @@
         <!--cloud services-->
         <appengine-sdk.version>2.0.10</appengine-sdk.version>
         <aws-java-sdk.version>1.12.797</aws-java-sdk.version>
-        <aws-java-sdk2.version>2.61.5</aws-java-sdk2.version>
+        <aws-java-sdk2.version>2.61.6</aws-java-sdk2.version>
         <google-gax.version>2.94.0</google-gax.version>
         <google-http-client.version>2.2.1</google-http-client.version>
         <google-cloud-bom.version>26.97.0</google-cloud-bom.version>
