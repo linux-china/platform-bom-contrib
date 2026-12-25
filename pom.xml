@@ -158,7 +158,7 @@
         <searchbox-jest.version>6.3.1</searchbox-jest.version>
         <smack4.version>4.5.0</smack4.version>
         <unirest-java.version>1.4.9</unirest-java.version>
-        <openfeign.version>13.19</openfeign.version>
+        <openfeign.version>13.20</openfeign.version>
         <javax-mail.version>1.6.3</javax-mail.version>
         <sun-mail.version>2.0.1</sun-mail.version>
         <javax-cache.version>1.1.1</javax-cache.version>
@@ -273,7 +273,7 @@
         <couchbase-client.version>3.13.2</couchbase-client.version>
         <openjpa.version>4.2.0</openjpa.version>
         <mysql.version>26.10.0</mysql.version>
-        <sqlserver.version>13.6.1.jre11</sqlserver.version>
+        <sqlserver.version>13.6.3.jre11</sqlserver.version>
         <oracle.version>23.26.4.0.0</oracle.version>
         <influxdb-java.version>2.25</influxdb-java.version>
         <r2dbc-bom.version>Borca-SR2</r2dbc-bom.version>
@@ -334,7 +334,7 @@
         <!--cloud services-->
         <appengine-sdk.version>2.0.10</appengine-sdk.version>
         <aws-java-sdk.version>1.12.797</aws-java-sdk.version>
-        <aws-java-sdk2.version>2.61.6</aws-java-sdk2.version>
+        <aws-java-sdk2.version>2.61.7</aws-java-sdk2.version>
         <google-gax.version>2.94.0</google-gax.version>
         <google-http-client.version>2.2.1</google-http-client.version>
         <google-cloud-bom.version>26.97.0</google-cloud-bom.version>
