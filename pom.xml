@@ -66,10 +66,10 @@
         <guice.version>7.0.0</guice.version>
         <boon.version>0.34</boon.version>
         <javatuples.version>1.2</javatuples.version>
-        <togglz.version>4.6.4</togglz.version>
+        <togglz.version>4.6.5</togglz.version>
         <ff4j.version>3.0.0</ff4j.version>
         <underscore.version>1.125</underscore.version>
-        <java-util.version>4.119.0</java-util.version>
+        <java-util.version>4.120.0</java-util.version>
         <json-io.version>4.119.0</json-io.version>
         <verbalregex.version>1.8</verbalregex.version>
         <reggie.version>0.5.0</reggie.version>
@@ -219,7 +219,7 @@
         <openpdf.version>4.0.1</openpdf.version>
         <jaxen.version>2.1.0</jaxen.version>
         <xom.version>1.4.6</xom.version>
-        <jte.version>3.2.5</jte.version>
+        <jte.version>3.3.0</jte.version>
         <evo-inflector.version>2.0</evo-inflector.version>
         <jdom2.version>2.0.6.1</jdom2.version>
         <graphql-java.version>26.2</graphql-java.version>
