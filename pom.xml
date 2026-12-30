@@ -289,7 +289,7 @@
         <jjwt.version>0.13.0</jjwt.version>
         <totp.version>1.7.1</totp.version>
         <shiro.version>3.0.2</shiro.version>
-        <hash4j.version>0.31.0</hash4j.version>
+        <hash4j.version>0.32.0</hash4j.version>
         <!--apache-->
         <httpcore.version>4.4.16</httpcore.version>
         <httpclient.version>4.5.14</httpclient.version>
@@ -334,7 +334,7 @@
         <!--cloud services-->
         <appengine-sdk.version>2.0.10</appengine-sdk.version>
         <aws-java-sdk.version>1.12.797</aws-java-sdk.version>
-        <aws-java-sdk2.version>2.61.7</aws-java-sdk2.version>
+        <aws-java-sdk2.version>2.61.9</aws-java-sdk2.version>
         <google-gax.version>2.94.0</google-gax.version>
         <google-http-client.version>2.2.1</google-http-client.version>
         <google-cloud-bom.version>26.97.0</google-cloud-bom.version>
