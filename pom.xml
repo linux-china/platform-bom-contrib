@@ -184,7 +184,7 @@
         <snakeyaml.version>2.7</snakeyaml.version>
         <json-patch.version>1.9</json-patch.version>
         <gson.version>2.15.0</gson.version>
-        <fastjson2.version>2.0.66</fastjson2.version>
+        <fastjson2.version>2.0.67</fastjson2.version>
         <protobuf.version>4.37.1</protobuf.version>
         <json-smart.versfion>2.5.2</json-smart.versfion>
         <json-path.version>3.0.0</json-path.version>
@@ -217,7 +217,7 @@
         <glassfish-jaxb.version>4.0.10</glassfish-jaxb.version>
         <woodstox5.version>7.3.0</woodstox5.version>
         <openpdf.version>4.0.1</openpdf.version>
-        <jaxen.version>2.1.0</jaxen.version>
+        <jaxen.version>2.1.1</jaxen.version>
         <xom.version>1.4.6</xom.version>
         <jte.version>3.3.0</jte.version>
         <evo-inflector.version>2.0</evo-inflector.version>
@@ -271,14 +271,14 @@
         <jaybird.version>6.0.7</jaybird.version>
         <jdbi.version>3.56.0</jdbi.version>
         <couchbase-client.version>3.13.2</couchbase-client.version>
-        <openjpa.version>4.2.0</openjpa.version>
+        <openjpa.version>4.3.0</openjpa.version>
         <mysql.version>26.10.0</mysql.version>
         <sqlserver.version>13.6.3.jre11</sqlserver.version>
         <oracle.version>23.26.4.0.0</oracle.version>
         <influxdb-java.version>2.25</influxdb-java.version>
         <r2dbc-bom.version>Borca-SR2</r2dbc-bom.version>
         <datastax.version>4.17.0</datastax.version>
-        <vibur.version>27.0</vibur.version>
+        <vibur.version>28.0</vibur.version>
         <!--security-->
         <cas-client.version>3.6.4</cas-client.version>
         <jasypt.version>1.9.3</jasypt.version>
@@ -364,7 +364,7 @@
         <javax-money.version>1.1</javax-money.version>
         <moneta.version>1.4.5</moneta.version>  <!-- javax money -->
         <angus-mail.version>2.1.0-M1</angus-mail.version>
-        <simplejavamail.version>9.3.13</simplejavamail.version>
+        <simplejavamail.version>9.3.14</simplejavamail.version>
         <!--springsource-->
         <spring.version>7.1.1</spring.version>
         <spring-framework.version>7.1.1</spring-framework.version>
